@@ -2,9 +2,9 @@ RetailHub Database Management System
 
 Overview
 RetailHub is a MySQL relational database built to manage customers, categories, products, orders, payments, and inventory for a retail business.
-
 Database Schema
 The database uses 7 normalized tables connected with primary keys, foreign keys, and check constraints. See documentation/retailhub_erd.png for the full entity relationship diagram.
+![RetailHub ERD](documentation/retailhub_erd.png)
 - Categories: stores product categories
 - Customers: stores customer profiles, unique emails, and registration dates
 - Products: stores product details, prices, catalog stock, and category links
